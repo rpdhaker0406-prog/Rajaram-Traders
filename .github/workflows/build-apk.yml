@@ -1,3 +1,4 @@
+
 name: Build Rajaram Traders APK
 
 on:
@@ -40,5 +41,3 @@ jobs:
         with:
           name: RajaramTraders-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
-          
